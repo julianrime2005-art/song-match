@@ -1,6 +1,0 @@
-[theme]
-primaryColor = "#0dff00"            # sliders, buttons, highlights
-backgroundColor = "#000000"          # main page
-secondaryBackgroundColor = "#303030" # sidebar and boxes
-textColor = "#ffffff"
-font = "sans serif"                  # or "serif" or "monospace"
